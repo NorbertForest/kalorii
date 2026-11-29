@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 15+: без принудительного edge-to-edge, иначе страница уходит под системные панели -->
+    <style name="AppTheme" parent="Base.App">
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
+    </style>
+</resources>

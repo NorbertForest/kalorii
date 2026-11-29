@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Калории и бюджет</string>
+    <string name="picker_hint">Выберите на сайте адрес или магазин, затем нажмите «Готово»</string>
+    <string name="done">Готово</string>
+    <string name="copied">Скопировано</string>
+    <string name="share">Поделиться</string>
+    <string name="no_app">Нет приложения, чтобы открыть ссылку</string>
+    <string name="fetch_start">запускаю поиск цен, попытка %1$d</string>
+    <string name="load_error">ошибка загрузки: %1$s</string>
+    <string name="bad_job">не удалось прочитать задание: %1$s</string>
+</resources>
